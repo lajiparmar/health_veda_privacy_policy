@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Health Veda Terms and Conditions — know your rights and responsibilities." />
+  <title>Terms and Conditions · Health Veda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green-primary: #2E7D4F;
+      --green-dark:    #1B5E35;
+      --green-light:   #E8F5EE;
+      --green-rule:    #C8E6D4;
+      --bg:            #F7FBF7;
+      --surface:       #FFFFFF;
+      --text-primary:  #1A2E22;
+      --text-body:     #2D4035;
+      --text-muted:    #5E7A68;
+      --text-label:    #3A6B50;
+      --radius:        12px;
+      --shadow:        0 2px 16px rgba(46,125,79,0.08);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text-body);
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--green-rule);
+      padding: 0 24px;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      background: var(--green-primary);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-mark svg { display: block; }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .logo-name {
+      font-family: 'Noto Serif', serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--green-dark);
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .logo-tagline {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 400;
+      letter-spacing: 0.2px;
+    }
+
+    /* ── HERO BAND ── */
+    .hero {
+      background: linear-gradient(135deg, var(--green-primary) 0%, var(--green-dark) 100%);
+      padding: 52px 24px 48px;
+      text-align: center;
+    }
+
+    .hero-label {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.9);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Noto Serif', serif;
+      font-size: clamp(26px, 5vw, 38px);
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.82);
+      max-width: 480px;
+      margin: 0 auto 28px;
+      line-height: 1.6;
+    }
+
+    .hero-date {
+      font-size: 13px;
+      color: rgba(255,255,255,0.65);
+      font-weight: 500;
+    }
+
+    /* ── TOC STRIP ── */
+    .toc-strip {
+      background: var(--green-light);
+      border-top: 1px solid var(--green-rule);
+      border-bottom: 1px solid var(--green-rule);
+      padding: 20px 24px;
+    }
+
+    .toc-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+    }
+
+    .toc-item {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-primary);
+      text-decoration: none;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+    }
+
+    .toc-item:hover { color: var(--green-dark); text-decoration: underline; }
+
+    /* ── MAIN LAYOUT ── */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    /* ── SECTION CARD ── */
+    .terms-section {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 36px 40px;
+      margin-bottom: 24px;
+      border: 1px solid var(--green-rule);
+      scroll-margin-top: 24px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--green-rule);
+    }
+
+    .section-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--green-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .section-icon svg { display: block; }
+
+    .section-title-group { flex: 1; }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--green-primary);
+      margin-bottom: 4px;
+    }
+
+    h2 {
+      font-family: 'Noto Serif', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.3;
+      letter-spacing: -0.2px;
+    }
+
+    /* ── OPENING STATEMENT ── */
+    .opening-statement {
+      background: var(--green-light);
+      border-left: 3px solid var(--green-primary);
+      border-radius: 0 8px 8px 0;
+      padding: 18px 20px;
+      margin-bottom: 20px;
+    }
+
+    .opening-statement p {
+      font-size: 15px;
+      color: var(--green-dark);
+      font-weight: 500;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* ── BODY TEXT ── */
+    p {
+      font-size: 15px;
+      color: var(--text-body);
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    /* ── WARNING BOX ── */
+    .warning-box {
+      background: #FFF8E1;
+      border: 1px solid #FFD54F;
+      border-left: 3px solid #F9A825;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .warning-box p {
+      font-size: 14px;
+      color: #5D4037;
+      font-weight: 500;
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    /* ── CLAUSE LIST ── */
+    .clause-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .clause-item {
+      display: flex;
+      gap: 12px;
+      padding: 13px 16px;
+      background: var(--bg);
+      border-radius: 8px;
+      border: 1px solid var(--green-rule);
+      align-items: flex-start;
+    }
+
+    .clause-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green-primary);
+      flex-shrink: 0;
+      margin-top: 8px;
+    }
+
+    .clause-text {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.65;
+    }
+
+    /* ── THIRD PARTY CARDS ── */
+    .tp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .tp-card {
+      border: 1px solid var(--green-rule);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .tp-header {
+      background: var(--green-light);
+      padding: 10px 16px;
+    }
+
+    .tp-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green-primary);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .tp-body {
+      padding: 13px 16px;
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    /* ── SCENARIO LIST ── */
+    .scenario-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .scenario {
+      border-left: 3px solid var(--green-rule);
+      padding: 12px 16px;
+      background: var(--bg);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .scenario-trigger {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .scenario p {
+      font-size: 14px;
+      color: var(--text-body);
+      margin: 0;
+    }
+
+    /* ── JURISDICTION BOX ── */
+    .jurisdiction-box {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--bg);
+      border: 1px solid var(--green-rule);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-top: 4px;
+    }
+
+    .jurisdiction-flag {
+      font-size: 28px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .jurisdiction-text { flex: 1; }
+
+    .jurisdiction-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 3px;
+    }
+
+    .jurisdiction-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* ── CONTACT CARD ── */
+    .contact-card {
+      background: linear-gradient(135deg, var(--green-primary) 0%, var(--green-dark) 100%);
+      border-radius: var(--radius);
+      padding: 36px 40px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .contact-card h2 {
+      color: #FFFFFF;
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .contact-card p {
+      color: rgba(255,255,255,0.82);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .contact-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFFFFF;
+      color: var(--green-dark);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .contact-email:hover { opacity: 0.9; }
+
+    .contact-note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 0;
+    }
+
+    /* ── DOC NAV ── */
+    .doc-nav {
+      background: var(--surface);
+      border: 1px solid var(--green-rule);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .doc-nav-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .doc-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--green-primary);
+      text-decoration: none;
+      padding: 8px 14px;
+      border: 1px solid var(--green-rule);
+      border-radius: 6px;
+      background: var(--bg);
+      transition: background 0.15s;
+    }
+
+    .doc-nav-link:hover { background: var(--green-light); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--green-rule);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .footer-brand {
+      font-family: 'Noto Serif', serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .footer-copy a {
+      color: var(--green-primary);
+      text-decoration: none;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .terms-section { padding: 24px 20px; }
+      .contact-card { padding: 28px 20px; }
+      .hero { padding: 40px 20px 36px; }
+      .doc-nav { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo-mark">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M12 3C8 3 5 6 5 10c0 5 7 11 7 11s7-6 7-11c0-4-3-7-7-7z" fill="white" opacity="0.9"/>
+        <path d="M12 8v8M9 11h6" stroke="#2E7D4F" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <div class="logo-name">Health Veda</div>
+      <div class="logo-tagline">Your health. Your knowledge. Your Veda.</div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-label">Legal Document</div>
+  <h1>Terms and Conditions</h1>
+  <p class="hero-sub">Please read these terms carefully before using Health Veda. They explain your rights and our responsibilities clearly.</p>
+  <div class="hero-date">Effective Date: [Your Launch Date]</div>
+</div>
+
+<!-- TOC STRIP -->
+<div class="toc-strip">
+  <div class="toc-inner">
+    <a class="toc-item" href="#acceptance">1. Acceptance</a>
+    <a class="toc-item" href="#eligibility">2. Eligibility</a>
+    <a class="toc-item" href="#medical">3. Medical Disclaimer</a>
+    <a class="toc-item" href="#responsibilities">4. Your Responsibilities</a>
+    <a class="toc-item" href="#health-connect">5. Health Connect</a>
+    <a class="toc-item" href="#local-data">6. Local Data</a>
+    <a class="toc-item" href="#journal">7. Journal</a>
+    <a class="toc-item" href="#third-party">8. Third Parties</a>
+    <a class="toc-item" href="#ip">9. Intellectual Property</a>
+    <a class="toc-item" href="#warranties">10. Warranties</a>
+    <a class="toc-item" href="#liability">11. Liability</a>
+    <a class="toc-item" href="#termination">12. Termination</a>
+    <a class="toc-item" href="#changes">13. Changes</a>
+    <a class="toc-item" href="#governing-law">14. Governing Law</a>
+    <a class="toc-item" href="#contact">15. Contact</a>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main>
+
+  <!-- 1. ACCEPTANCE -->
+  <div class="terms-section" id="acceptance">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 2L4 5v5c0 3.9 2.6 7.5 6 8.5 3.4-1 6-4.6 6-8.5V5L10 2z" stroke="#2E7D4F" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M7 10l2 2 4-4" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 1</div>
+        <h2>Acceptance of Terms</h2>
+      </div>
+    </div>
+    <div class="opening-statement">
+      <p>By downloading or using Health Veda, you agree to these Terms and Conditions. If you do not agree, please do not use the app.</p>
+    </div>
+    <p>These Terms form a binding agreement between you and the developer of Health Veda. Continued use of the app after any update to these Terms means you accept the revised version.</p>
+  </div>
+
+  <!-- 2. ELIGIBILITY -->
+  <div class="terms-section" id="eligibility">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="7" r="3" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M4 17c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 2</div>
+        <h2>Who Can Use the App</h2>
+      </div>
+    </div>
+    <p>Health Veda is a general wellness, fitness, nutrition, and mindfulness tracking application intended for teenagers and adults.</p>
+    <div class="clause-list">
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text"><strong>Ages 13 and above:</strong> Health Veda is suitable for users aged 13 and above. Users between 13 and 17 should use the app with the guidance and consent of a parent or legal guardian where required by applicable law.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text"><strong>Under 13:</strong> Health Veda is not directed at children under the age of 13. We do not knowingly collect personal data from children under 13. Since all data is stored locally on your device with no server involvement, we have no mechanism to collect or verify age.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. MEDICAL DISCLAIMER -->
+  <div class="terms-section" id="medical">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="7" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M10 7v3l2 2" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="10" cy="14" r="0.8" fill="#2E7D4F"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 3</div>
+        <h2>What the App Is and Is Not</h2>
+      </div>
+    </div>
+    <div class="warning-box">
+      <p>Health Veda is not a medical device, diagnostic tool, or substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified doctor or healthcare professional for any health concern.</p>
+    </div>
+    <p>Health Veda is a personal wellness tracking tool for self-monitoring purposes only. The BMI calculator, calorie tracker, step counter, and activity tracker are for general awareness only and should not be relied upon as the sole basis for medical decisions.</p>
+  </div>
+
+  <!-- 4. USER RESPONSIBILITIES -->
+  <div class="terms-section" id="responsibilities">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <rect x="4" y="3" width="12" height="14" rx="2" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M7 8h6M7 11h4" stroke="#2E7D4F" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 4</div>
+        <h2>Your Responsibilities</h2>
+      </div>
+    </div>
+    <p>You are responsible for the accuracy of data you enter into Health Veda. The app performs calculations based on your inputs — height, weight, food logs, and activity entries. If incorrect data is entered, the app will produce incorrect outputs. This is your responsibility, not ours.</p>
+    <div class="clause-list">
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">You must not use the app for any unlawful purpose.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">You must not attempt to reverse engineer, copy, modify, or redistribute the app or its content.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">You must not use the app in any way that could damage, disable, or impair the app or interfere with other users' enjoyment of it.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. HEALTH CONNECT -->
+  <div class="terms-section" id="health-connect">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 4v12M4 10h12" stroke="#2E7D4F" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="10" cy="10" r="7" stroke="#2E7D4F" stroke-width="1.6"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 5</div>
+        <h2>Health Connect</h2>
+      </div>
+    </div>
+    <p>Health Veda reads step count data from Android Health Connect solely to display step information within the app. You grant this permission voluntarily through the Android permissions system.</p>
+    <div class="scenario-list">
+      <div class="scenario">
+        <div class="scenario-trigger">Revoking permission</div>
+        <p>You can revoke Health Connect permission at any time through your Android settings or Health Connect settings. Revoking permission will stop step data from displaying in the app.</p>
+      </div>
+      <div class="scenario">
+        <div class="scenario-trigger">Data scope</div>
+        <p>Health Veda reads step count data only. It does not write any data to Health Connect and does not request access to any other Health Connect data type.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. LOCAL DATA -->
+  <div class="terms-section" id="local-data">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <rect x="3" y="6" width="14" height="10" rx="2" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M7 6V5a3 3 0 0 1 6 0v1" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 6</div>
+        <h2>Local Data and No Backup</h2>
+      </div>
+    </div>
+    <p>All data entered in Health Veda is stored locally on your device. Health Veda does not back up any data to any server or cloud service.</p>
+    <div class="clause-list">
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">If you uninstall the app, all data is permanently deleted and cannot be recovered.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">If your device is lost, damaged, or factory reset, all Health Veda data is permanently lost.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">We are not liable for any data loss resulting from device issues, app uninstallation, or operating system updates.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. JOURNAL -->
+  <div class="terms-section" id="journal">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <rect x="4" y="3" width="12" height="14" rx="2" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M7 7h6M7 10h6M7 13h4" stroke="#2E7D4F" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 7</div>
+        <h2>Journal and Password</h2>
+      </div>
+    </div>
+    <p>The journal in Health Veda is protected by a password you set on first use.</p>
+    <div class="scenario-list">
+      <div class="scenario">
+        <div class="scenario-trigger">If you forget your password</div>
+        <p>All journal entries are permanently deleted. This is by design to protect your privacy. There is no recovery option and we cannot assist with recovery.</p>
+      </div>
+      <div class="scenario">
+        <div class="scenario-trigger">Our liability</div>
+        <p>We are not liable for journal data lost due to a forgotten password. By using the journal, you accept this condition.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. THIRD PARTY -->
+  <div class="terms-section" id="third-party">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="7" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M10 6v4l3 2" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 8</div>
+        <h2>Third Party Services</h2>
+      </div>
+    </div>
+    <p>Health Veda uses the following third-party services. Each is governed by its own terms of service and privacy policy.</p>
+    <div class="tp-list">
+      <div class="tp-card">
+        <div class="tp-header"><div class="tp-badge">Firebase Analytics · Google</div></div>
+        <p class="tp-body">Used to understand general feature usage and improve the app experience.</p>
+      </div>
+      <div class="tp-card">
+        <div class="tp-header"><div class="tp-badge">Firebase Crashlytics · Google</div></div>
+        <p class="tp-body">Used to detect app crashes, errors, and stability issues.</p>
+      </div>
+      <div class="tp-card">
+        <div class="tp-header"><div class="tp-badge">Android Health Connect · Google</div></div>
+        <p class="tp-body">Used to read step count data from your device.</p>
+      </div>
+    </div>
+    <p style="margin-top: 16px;">We are not responsible for how these third-party services operate. Your use of these services through Health Veda is subject to Google's terms and policies.</p>
+  </div>
+
+  <!-- 9. INTELLECTUAL PROPERTY -->
+  <div class="terms-section" id="ip">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="7" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M8 7.5c0-1.1.9-2 2-2s2 .9 2 2c0 1.5-2 2.5-2 4" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="10" cy="14.5" r="0.8" fill="#2E7D4F"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 9</div>
+        <h2>Intellectual Property</h2>
+      </div>
+    </div>
+    <p>Health Veda, its name, logo, design, content, food database, activity database, and all associated materials are owned by the developer. You are granted a limited, non-exclusive, non-transferable license to use the app on your personal device for personal wellness tracking purposes only.</p>
+    <div class="clause-list">
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">You may not copy, modify, or distribute the app or its content.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">You may not create derivative works from the app, its food database, or its activity database.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">You may not use the Health Veda name or logo without prior written permission.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10. WARRANTIES -->
+  <div class="terms-section" id="warranties">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 2L4 5v5c0 3.9 2.6 7.5 6 8.5 3.4-1 6-4.6 6-8.5V5L10 2z" stroke="#2E7D4F" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 10</div>
+        <h2>Disclaimer of Warranties</h2>
+      </div>
+    </div>
+    <p>Health Veda is provided on an as-is and as-available basis. We make no warranty that the app will be error-free, uninterrupted, or suitable for any particular purpose.</p>
+    <div class="clause-list">
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">Calorie estimates, BMI values, step counts, and activity calorie calculations are approximate and for general reference only.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">We do not warrant the accuracy of any health calculation or data shown in the app.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">We do not guarantee the app will be available at all times or on all devices.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 11. LIABILITY -->
+  <div class="terms-section" id="liability">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 3v8M10 15v1" stroke="#2E7D4F" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="10" cy="10" r="7" stroke="#2E7D4F" stroke-width="1.6"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 11</div>
+        <h2>Limitation of Liability</h2>
+      </div>
+    </div>
+    <p>To the maximum extent permitted by applicable law, we are not liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use Health Veda.</p>
+    <div class="clause-list">
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">Health decisions made based on app data.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">Data loss due to device issues, uninstallation, or operating system updates.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">Any injury arising from activity tracking or fitness suggestions in the app.</div>
+      </div>
+      <div class="clause-item">
+        <div class="clause-dot"></div>
+        <div class="clause-text">Loss of journal entries due to forgotten password.</div>
+      </div>
+    </div>
+    <p style="margin-top: 20px;">Nothing in these Terms excludes liability that cannot be excluded under applicable law.</p>
+  </div>
+
+  <!-- 12. TELE-MANAS -->
+  <!-- 12. TERMINATION -->
+  <div class="terms-section" id="termination">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <circle cx="10" cy="10" r="7" stroke="#2E7D4F" stroke-width="1.6"/>
+          <path d="M7 10h6M13 10l-2-2M13 10l-2 2" stroke="#2E7D4F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 12</div>
+        <h2>Termination</h2>
+      </div>
+    </div>
+    <div class="scenario-list">
+      <div class="scenario">
+        <div class="scenario-trigger">By you</div>
+        <p>You may stop using Health Veda at any time by uninstalling the application from your device. Uninstalling the app will permanently delete all locally stored data.</p>
+      </div>
+      <div class="scenario">
+        <div class="scenario-trigger">By us</div>
+        <p>We reserve the right to discontinue or withdraw the application at any time. We are not liable for any loss or inconvenience caused by discontinuation of the app.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 13. CHANGES -->
+  <div class="terms-section" id="changes">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M4 10a6 6 0 1 0 6-6" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M4 6v4h4" stroke="#2E7D4F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 13</div>
+        <h2>Changes to the App and Terms</h2>
+      </div>
+    </div>
+    <p>We reserve the right to update, modify, or discontinue Health Veda at any time without prior notice. We also reserve the right to update these Terms at any time.</p>
+    <p>Continued use of the app after an update means you accept the revised Terms. The updated Terms will always be available within the app with a revised effective date.</p>
+  </div>
+
+  <!-- 14. GOVERNING LAW -->
+  <div class="terms-section" id="governing-law">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 3l1.5 4h4l-3.2 2.4 1.2 4L10 11l-3.5 2.4 1.2-4L4.5 7h4L10 3z" stroke="#2E7D4F" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="section-title-group">
+        <div class="section-label">Section 14</div>
+        <h2>Governing Law</h2>
+      </div>
+    </div>
+    <p>These Terms are governed by the laws of India.</p>
+    <div class="jurisdiction-box">
+      <div class="jurisdiction-flag">🇮🇳</div>
+      <div class="jurisdiction-text">
+        <div class="jurisdiction-title">Jurisdiction: Surat, Gujarat, India</div>
+        <p class="jurisdiction-desc">Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the competent courts in Surat, Gujarat, India.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DOC NAV -->
+  <div class="doc-nav">
+    <span class="doc-nav-label">Also read</span>
+    <a class="doc-nav-link" href="index.html">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M7 1.5L2 4v4c0 2.7 1.8 5.2 5 6 3.2-.8 5-3.3 5-6V4L7 1.5z" stroke="#2E7D4F" stroke-width="1.3" stroke-linejoin="round"/>
+      </svg>
+      Privacy Policy
+    </a>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact-card" id="contact">
+    <h2>Have a Question About These Terms?</h2>
+    <p>Write to us and we will respond within 7 working days.</p>
+    <a href="mailto:healthveda.support@gmail.com" class="contact-email">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <rect x="2" y="4" width="12" height="9" rx="2" stroke="#2E7D4F" stroke-width="1.4"/>
+        <path d="M2 6l6 4 6-4" stroke="#2E7D4F" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      healthveda.support@gmail.com
+    </a>
+    <p class="contact-note">Health Veda · Made in India 🇮🇳</p>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">Health Veda</div>
+    <p class="footer-copy">© 2026 Health Veda. All rights reserved. ·
+      <a href="index.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms and Conditions</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
